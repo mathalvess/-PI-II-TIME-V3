@@ -1,4 +1,4 @@
-/* Autor: Lucas Marassi Cipriano Pereira
+/* Autor: Matheus Augusto Alves
    Carrega o historico de alteracoes da demanda atual (tela de detalhes)
    Sistema de Acompanhamento de Demandas - Projeto Integrador 2 */
 const listaHistorico = document.getElementById("lista-historico");
